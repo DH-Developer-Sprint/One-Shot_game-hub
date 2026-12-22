@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#050f21" />
-  <title>One Shot — Top-Up Center</title>
+  <title>One Shot — Official Game Hub</title>
   <link rel="icon" type="image/jpeg" href="oneshot-logo.jpg" />
   <link rel="shortcut icon" type="image/jpeg" href="oneshot-logo.jpg" />
   <link rel="apple-touch-icon" href="oneshot-logo.jpg" />
@@ -22,7 +22,7 @@
       --muted: #9bb7d6;
       --border: rgba(56, 189, 248, 0.28);
     }
-    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+- { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
     body {
       margin: 0;
       background:
@@ -332,73 +332,28 @@
       display: block;
     }
 
-    /* Packs Grid */
-    .packs-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 10px;
-      margin-top: 8px;
-    }
-    .pack-btn {
-      background: var(--bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-      text-align: left;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .pack-btn.selected {
-      border-color: var(--cyan);
-      background: rgba(0, 123, 255, 0.22);
-    }
-    .pack-badge {
-      font-size: 11px;
-      font-weight: 800;
-      color: var(--cyan);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    /* Order Form */
-    .field-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-      margin-top: 8px;
-    }
-    .field-input {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 14px;
-    }
-    .topup-guide-card {
+    /* Big How to Install Box */
+    .install-guide-card {
       padding: 24px 20px;
       border: 2px solid var(--cyan);
     }
-    .topup-guide-card h2 {
-      font-size: 24px;
+    .install-guide-card h2 {
+      font-size: 26px;
       margin-bottom: 12px;
     }
-    .topup-steps {
+    .install-steps {
       margin: 0;
       padding-left: 20px;
       color: var(--muted);
       font-size: 15px;
       line-height: 1.75;
     }
-    .topup-steps li {
+    .install-steps li {
       margin-bottom: 8px;
     }
 
-    .cta-wrap {
+    /* Bigger Install Green Button */
+    .install-cta-wrap {
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -406,7 +361,7 @@
       gap: 10px;
       padding: 18px;
     }
-    .topup-btn-big {
+    .install-btn-big {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -417,14 +372,15 @@
       background: var(--green);
       color: #fff;
       border: 2px solid #4ade80;
-      font-size: 20px;
+      font-size: 21px;
       font-weight: 900;
       letter-spacing: 0.04em;
+      text-decoration: none;
       cursor: pointer;
       box-shadow: 0 8px 24px rgba(22, 163, 74, 0.35);
       transition: background 0.2s ease, transform 0.15s ease;
     }
-    .topup-btn-big:hover {
+    .install-btn-big:hover {
       background: var(--green-hover);
       transform: translateY(-1px);
     }
@@ -473,7 +429,7 @@
         <img src="logo.jpg" alt="Sprint" />
         <div>
           <div style="font-weight:800;font-size:15px;">Sprint</div>
-          <div class="muted" style="font-size:11px;">One Shot Top-Up Center</div>
+          <div class="muted" style="font-size:11px;">Official Game Hub</div>
         </div>
       </div>
       <nav class="nav-icons" aria-label="Primary">
@@ -483,14 +439,14 @@
             <circle cx="12" cy="12" r="10"/><line x1="12" y1="10" x2="12" y2="16"/><circle cx="12" cy="7" r="1" fill="currentColor"/>
           </svg>
         </a>
-        <!-- 2: Game Hub (controller icon) -->
-        <a class="circle-btn" href="https://dh-developer-sprint.github.io/Sprint-game-hub/" title="Game Hub" aria-label="Game Hub">
+        <!-- 2: Game Hub (controller icon - ACTIVE) -->
+        <a class="circle-btn active" href="https://dh-developer-sprint.github.io/Sprint-game-hub/" title="Game Hub" aria-label="Game Hub">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <rect x="2" y="6" width="20" height="12" rx="5"/><path d="M8 10v4M6 12h4"/><circle cx="16" cy="11" r="1.2" fill="currentColor"/><circle cx="18.5" cy="13" r="1.2" fill="currentColor"/>
           </svg>
         </a>
-        <!-- 3: Top-Up (blue gem icon - ACTIVE) -->
-        <a class="circle-btn active" href="https://dh-developer-sprint.github.io/Topup-Center/" title="Top-Up Center" aria-label="Top-Up Center">
+        <!-- 3: Top-Up (blue gem icon) -->
+        <a class="circle-btn" href="https://dh-developer-sprint.github.io/Topup-Center/" title="Top-Up Center" aria-label="Top-Up Center">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="#38bdf8" stroke="#007bff" stroke-width="1.5">
             <polygon points="6,3 18,3 22,9 12,21 2,9"/>
           </svg>
@@ -539,90 +495,68 @@
     <section class="card">
       <div class="banner-stage">
         <div class="banner-track" id="bannerTrack">
-          <div class="banner-slide"><img src="banner1.webp" alt="One Shot Top-Up Now Banner" /></div>
-          <div class="banner-slide"><img src="banner2.webp" alt="One Shot Top-Up Now Showcase Banner" /></div>
-          <div class="banner-slide"><img src="banner3.webp" alt="One Shot Get VIP Banner" /></div>
-          <div class="banner-slide"><img src="banner4.webp" alt="One Shot Unlock Now Weapon Banner" /></div>
-          <div class="banner-slide"><img src="banner5.webp" alt="One Shot Unlock Now Bundles Banner" /></div>
+          <div class="banner-slide"><img src="banner1.webp" alt="One Shot Play Now Banner" /></div>
+          <div class="banner-slide"><img src="banner2.webp" alt="One Shot Coming Soon Banner" /></div>
+          <div class="banner-slide"><img src="banner3.jpg" alt="One Shot Exclusive Bundles Showcase Banner" /></div>
+          <div class="banner-slide"><img src="banner4.jpg" alt="One Shot Drop Zone Banner" /></div>
+          <div class="banner-slide"><img src="banner5.jpg" alt="One Shot 4v4 Squad Arena Banner" /></div>
           <!-- Duplicate set for seamless loop -->
-          <div class="banner-slide"><img src="banner1.webp" alt="One Shot Top-Up Now Banner" /></div>
-          <div class="banner-slide"><img src="banner2.webp" alt="One Shot Top-Up Now Showcase Banner" /></div>
-          <div class="banner-slide"><img src="banner3.webp" alt="One Shot Get VIP Banner" /></div>
-          <div class="banner-slide"><img src="banner4.webp" alt="One Shot Unlock Now Weapon Banner" /></div>
-          <div class="banner-slide"><img src="banner5.webp" alt="One Shot Unlock Now Bundles Banner" /></div>
+          <div class="banner-slide"><img src="banner1.webp" alt="One Shot Play Now Banner" /></div>
+          <div class="banner-slide"><img src="banner2.webp" alt="One Shot Coming Soon Banner" /></div>
+          <div class="banner-slide"><img src="banner3.jpg" alt="One Shot Exclusive Bundles Showcase Banner" /></div>
+          <div class="banner-slide"><img src="banner4.jpg" alt="One Shot Drop Zone Banner" /></div>
+          <div class="banner-slide"><img src="banner5.jpg" alt="One Shot 4v4 Squad Arena Banner" /></div>
         </div>
       </div>
     </section>
 
-    <!-- Huge One Shot Logo Showcase -->
+    <!-- Huge One Shot Logo Showcase (replaces Notice Board) -->
     <section class="card hero-logo-card">
       <img src="oneshot-logo.jpg" alt="One Shot Official Logo" />
-      <div style="font-size:24px;font-weight:900;letter-spacing:0.03em;">One Shot Top-Up Center</div>
+      <div style="font-size:24px;font-weight:900;letter-spacing:0.03em;">One Shot</div>
     </section>
 
-    <!-- Packages -->
+    <!-- About One Shot (replaces About Sprint) -->
     <section class="card">
-      <h2>Select Top-Up Package</h2>
-      <p class="muted" style="margin:0 0 8px;">
-        Automated Dialog Genie / PayPal settlement and Firebase server-side delivery are <strong>Coming Soon</strong>.
-        You can preview and select packages below before the backend goes live.
+      <h2>About One Shot</h2>
+      <p class="muted" style="margin:0 0 12px;">
+        <strong>One Shot</strong> is a flagship gaming title and branch developed under the <strong>Sprint</strong>
+        ecosystem—founded by <strong>L.H.D Heshan</strong>—designed for players who want fast-paced rounds,
+        high-stakes precision, and a dedicated hub inside the wider Sprint network. Built to sit alongside the main
+        <strong>Official Game Hub</strong>, One Shot focuses on clear navigation, quick access to updates, and a
+        unified dark-mode experience across mobile and desktop screens.
       </p>
-      <div class="packs-grid" id="packsGrid">
-        <button class="pack-btn selected" type="button" data-pack="Weekly Subscription">
-          <span class="pack-badge">Subscription</span>
-          <strong>Weekly Subscription</strong>
-          <span class="muted">Pricing &amp; auto-delivery pending</span>
-        </button>
-        <button class="pack-btn" type="button" data-pack="Gems Pack">
-          <span class="pack-badge">Currency</span>
-          <strong>Gems Pack</strong>
-          <span class="muted">Pricing &amp; auto-delivery pending</span>
-        </button>
-        <button class="pack-btn" type="button" data-pack="Row Premium">
-          <span class="pack-badge">Pass</span>
-          <strong>Row Premium</strong>
-          <span class="muted">Pricing &amp; auto-delivery pending</span>
-        </button>
-        <button class="pack-btn" type="button" data-pack="Row Plus">
-          <span class="pack-badge">Pass</span>
-          <strong>Row Plus</strong>
-          <span class="muted">Pricing &amp; auto-delivery pending</span>
-        </button>
-        <button class="pack-btn" type="button" data-pack="VIP Access">
-          <span class="pack-badge">VIP</span>
-          <strong>Get VIP</strong>
-          <span class="muted">Pricing &amp; auto-delivery pending</span>
-        </button>
-      </div>
+      <p class="muted" style="margin:0 0 12px;">
+        Within the competitive landscape, One Shot draws inspiration from high-intensity action, tactical shooters, and
+        open-world/survival benchmarks—standing alongside major names like <strong>Garena</strong> and <strong>GTA</strong>
+        in ambition, while keeping its own identity as a focused Sprint release. Players can expect future expansion
+        around community events, seasonal modes, official builds, and direct links to the
+        <strong>One Shot Top-Up Center</strong> once live.
+      </p>
+      <p class="muted" style="margin:0;">
+        Every official release, installer, and announcement for One Shot is published through verified Sprint
+        channels—never through unofficial mirrors or messages asking for passwords, OTPs, or account takeovers.
+      </p>
     </section>
 
-    <!-- Player Details (No Passwords or OTPs) -->
-    <section class="card">
-      <h2>Player Account Details</h2>
-      <div class="field-grid">
-        <input id="playerUid" class="field-input" type="text" placeholder="One Shot Player UID (required when live)" />
-        <input id="playerEmail" class="field-input" type="email" placeholder="Receipt / Account Email (no password or OTP)" />
-      </div>
-    </section>
-
-    <!-- How to Top-Up -->
-    <section class="card topup-guide-card">
-      <h2>How Automated Top-Up Will Work</h2>
-      <ol class="topup-steps">
-        <li>Complete merchant/gateway setup (Dialog Genie / PayPal under verified adult Commercial Bank details) and configure Firebase backend webhooks.</li>
-        <li>Choose a <strong>One Shot</strong> package and enter your <strong>UID</strong> and <strong>Email</strong> above.</li>
-        <li>Complete checkout once live; your backend verifies the payment webhook before crediting the player account.</li>
-        <li>Never share passwords, OTPs, or full Google account access.</li>
+    <!-- Big How to Install Box -->
+    <section class="card install-guide-card">
+      <h2>How to Install</h2>
+      <ol class="install-steps">
+        <li>Wait for the official <strong>One Shot APK</strong> release—it is currently <strong>Coming Soon</strong> and not yet available for download.</li>
+        <li>Once published here, tap the green <strong>Install</strong> button below to download the verified APK file directly from Sprint.</li>
+        <li>If your Android device prompts you, allow installation from your browser for that one-time setup.</li>
+        <li>Open <strong>One Shot</strong> after installation completes, and only use official Sprint links for top-ups or support.</li>
       </ol>
     </section>
 
-    <!-- Checkout CTA (Coming Soon — no WhatsApp routing) -->
-    <section class="card cta-wrap">
-      <button id="checkoutBtn" class="topup-btn-big" type="button" onclick="handleCheckoutPreview()">
-        Auto Top-Up — Coming Soon
+    <!-- Bigger Install Green Button (Coming Soon until APK is ready) -->
+    <section class="card install-cta-wrap">
+      <button id="installBtn" class="install-btn-big" type="button" onclick="handleInstallClick()">
+        Install — Coming Soon
       </button>
-      <div id="checkoutStatus" class="muted" style="text-align:center;">
-        Selected: <strong>Weekly Subscription</strong>. Payment gateway &amp; Firebase webhook delivery are not active yet.
+      <div id="installStatus" class="muted" style="text-align:center;">
+        APK build is currently in development. Check back soon for the official release.
       </div>
     </section>
 
@@ -686,25 +620,10 @@
       panel.classList.add("open");
     };
 
-    // Package selection (preview only)
-    let selectedPack = "Weekly Subscription";
-    const packButtons = document.querySelectorAll(".pack-btn");
-    const statusEl = document.getElementById("checkoutStatus");
-    packButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        packButtons.forEach((b) => b.classList.remove("selected"));
-        btn.classList.add("selected");
-        selectedPack = btn.dataset.pack;
-        statusEl.innerHTML = `Selected: <strong>${selectedPack}</strong>. Payment gateway &amp; Firebase webhook delivery are not active yet.`;
-      });
-    });
-
-    function handleCheckoutPreview() {
-      const uid = document.getElementById("playerUid").value.trim();
-      const email = document.getElementById("playerEmail").value.trim();
-      const targetInfo = uid ? ` for UID <strong>${uid}</strong>` : "";
-      const emailInfo = email ? ` (${email})` : "";
-      statusEl.innerHTML = `<strong>Coming Soon:</strong> Automated checkout for <strong>${selectedPack}</strong>${targetInfo}${emailInfo} will connect after Dialog Genie/PayPal &amp; Firebase webhooks are configured.`;
+    // Coming Soon install handler (swap to APK URL when ready)
+    function handleInstallClick() {
+      const status = document.getElementById("installStatus");
+      status.textContent = "One Shot APK is Coming Soon — official download link will go live here once released.";
     }
   </script>
 </body>
